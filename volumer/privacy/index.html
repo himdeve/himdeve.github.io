@@ -18,7 +18,7 @@
 <main id="content">
 
 <p class="crumb"><a href="../">Volumer</a></p><h1>Privacy Policy</h1>
-<dl class="doc-meta"><div><dt>Document</dt><dd>VOL-PRIV</dd></div><div><dt>Version</dt><dd>3.0</dd></div><div><dt>Status</dt><dd>In force</dd></div><div><dt>Published</dt><dd>10 December 2026</dd></div><div><dt>Effective</dt><dd>10 December 2026</dd></div></dl><p class="meta"><a href="../history/#privacy">Versions and changes</a></p>
+<dl class="doc-meta"><div><dt>Document</dt><dd>VOL-PRIV</dd></div><div><dt>Version</dt><dd>3.1</dd></div><div><dt>Status</dt><dd>In force</dd></div><div><dt>Published</dt><dd>10 December 2026</dd></div><div><dt>Effective</dt><dd>10 December 2026</dd></div></dl><p class="meta"><a href="../history/#privacy">Versions and changes</a></p>
 <p class="meta translation-note">Available in English and Slovak. For the other languages of the app, the English version applies until a reviewed translation is published. No language version limits the rights you have under the law of your country.</p>
 <nav class="toc" aria-label="Contents"><h2>Contents</h2><ol><li><a href="#summary">In short</a></li><li><a href="#controller">1. Who is responsible</a></li><li><a href="#on-device">2. Data that stays on your phone</a></li><li><a href="#backups">3. Your backups</a></li><li><a href="#with-consent">4. Data sent to Google with your consent</a></li><li><a href="#without-consent">5. Data sent without consent, to run the app</a></li><li><a href="#news">6. News and offers</a></li><li><a href="#purchases">7. Purchases and tips</a></li><li><a href="#website-email">8. This website and e-mails</a></li><li><a href="#legal-bases">9. Legal bases (EU / EEA, UK, Switzerland)</a></li><li><a href="#recipients">10. Who receives data</a></li><li><a href="#transfers">11. Transfers outside the EU / EEA</a></li><li><a href="#retention">12. How long we keep data</a></li><li><a href="#deletion">13. Deleting data</a></li><li><a href="#security">14. Security</a></li><li><a href="#rights">15. Your rights</a></li><li><a href="#us-states">16. Additional information for residents of US states</a></li><li><a href="#other-countries">17. Other countries</a></li><li><a href="#children">18. Children</a></li><li><a href="#permissions">19. Permissions</a></li><li><a href="#changes">20. Changes to this policy</a></li><li><a href="#contact">21. Contact</a></li></ol></nav>
 <section id="summary">
@@ -149,7 +149,7 @@
 <tr><td>On-device data</td><td>Until you delete it in the app, choose “Start fresh”, or delete the app.</td></tr>
 <tr><td>Usage statistics (event data)</td><td>14 months (the longest period Google Analytics offers), then deleted automatically by Google. While you keep using the app, the period for data tied to its random app ID starts again with each use. Aggregated reports without identifiers can be kept longer.</td></tr>
 <tr><td>Crash reports</td><td>90 days.</td></tr>
-<tr><td>Installation identifiers, push tokens and topic subscriptions</td><td>Until deleted (section 13) or until Firebase deletes them as inactive under its own rules.</td></tr>
+<tr><td>Installation identifiers, push tokens and topic subscriptions</td><td>Until Firebase deletes them as inactive under its own rules; topic subscriptions also end when you turn news off.</td></tr>
 <tr><td>E-mails</td><td>As long as needed to answer you, then up to 3 years in case of follow-up questions or legal claims; longer only if a dispute requires it.</td></tr>
 <tr><td>Accounting records of sales</td><td>As long as tax and accounting law requires (in Slovakia generally 10 years).</td></tr>
 </tbody>
@@ -158,14 +158,10 @@
 
 <section id="deletion">
 <h2>13. Deleting data</h2>
-<p><strong>In the app:</strong> Settings → Privacy and notifications → <em>Delete collected data</em> does three things on your phone and at Google:</p>
-<ol>
-<li>it deletes crash reports not yet sent;</li>
-<li>it clears the Analytics data stored on your phone and gives the app a new app-instance identifier, so later statistics are not linked to earlier ones;</li>
-<li>it deletes the Firebase installation identifier at Google. Firebase then removes the data tied to that identifier (Remote Config, Cloud Messaging and other Firebase services that use it) from its live and backup systems within 180 days, and the app joins the news topics again with a new identifier if news is on.</li>
-</ol>
-<p><strong>What it does not delete:</strong> usage statistics and crash reports already received by Google. They are deleted automatically when their retention period ends (section 12). We cannot link them to you; if you can give us the app-instance identifier, we will ask Google to delete them earlier. Your settings on the phone and your backups also stay.</p>
-<p>Deleting the app deletes everything on your phone. More options: <a href="../privacy-requests/">Privacy requests &amp; data deletion</a>.</p>
+<p><strong>In the app:</strong> in Settings → Privacy and notifications, turn off <em>Usage statistics</em>, <em>Crash reports</em> or <em>News and offers</em>. From then on nothing more is sent for that purpose: crash reports not yet sent are deleted on the phone, and the app leaves the news topics.</p>
+<p><strong>Deleting the app</strong> deletes everything on your phone, including its random identifiers, so nothing sent later can be linked to what was sent before. Copies in your own backups follow section 3.</p>
+<p><strong>At Google:</strong> usage statistics, crash reports and installation identifiers already received are deleted automatically when their retention period ends (section 12). They are pseudonymous and Volumer has no account, so we cannot tell which of them are yours (Art. 11 GDPR); if you can give us the app-instance identifier, we will ask Google to delete them earlier.</p>
+<p>More options: <a href="../privacy-requests/">Privacy requests &amp; data deletion</a>.</p>
 </section>
 
 <section id="security">

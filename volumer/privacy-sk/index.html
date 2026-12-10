@@ -18,7 +18,7 @@
 <main id="content">
 
 <p class="crumb"><a href="../sk/">Volumer</a></p><h1>Zásady ochrany súkromia</h1>
-<dl class="doc-meta"><div><dt>Dokument</dt><dd>VOL-PRIV</dd></div><div><dt>Verzia</dt><dd>3.0</dd></div><div><dt>Stav</dt><dd>Účinný</dd></div><div><dt>Zverejnené</dt><dd>10. decembra 2026</dd></div><div><dt>Účinné od</dt><dd>10. decembra 2026</dd></div></dl><p class="meta"><a href="../history-sk/#privacy">Verzie a zmeny</a></p>
+<dl class="doc-meta"><div><dt>Dokument</dt><dd>VOL-PRIV</dd></div><div><dt>Verzia</dt><dd>3.1</dd></div><div><dt>Stav</dt><dd>Účinný</dd></div><div><dt>Zverejnené</dt><dd>10. decembra 2026</dd></div><div><dt>Účinné od</dt><dd>10. decembra 2026</dd></div></dl><p class="meta"><a href="../history-sk/#privacy">Verzie a zmeny</a></p>
 <p class="meta translation-note">K dispozícii v angličtine a slovenčine. Pre ostatné jazyky aplikácie platí anglická verzia, kým nebude zverejnený skontrolovaný preklad. Žiadna jazyková verzia neobmedzuje práva, ktoré vám dáva právo vašej krajiny.</p>
 <nav class="toc" aria-label="Obsah"><h2>Obsah</h2><ol><li><a href="#summary">Stručne</a></li><li><a href="#controller">1. Kto zodpovedá za vaše údaje</a></li><li><a href="#on-device">2. Údaje, ktoré zostávajú v telefóne</a></li><li><a href="#backups">3. Vaše zálohy</a></li><li><a href="#with-consent">4. Údaje odosielané spoločnosti Google s vaším súhlasom</a></li><li><a href="#without-consent">5. Údaje odosielané bez súhlasu, na chod aplikácie</a></li><li><a href="#news">6. Novinky a ponuky</a></li><li><a href="#purchases">7. Nákupy a príspevky</a></li><li><a href="#website-email">8. Tento web a e-maily</a></li><li><a href="#legal-bases">9. Právne základy (EÚ / EHP, Spojené kráľovstvo, Švajčiarsko)</a></li><li><a href="#recipients">10. Kto údaje dostáva</a></li><li><a href="#transfers">11. Prenosy mimo EÚ / EHP</a></li><li><a href="#retention">12. Ako dlho údaje uchovávame</a></li><li><a href="#deletion">13. Vymazanie údajov</a></li><li><a href="#security">14. Zabezpečenie</a></li><li><a href="#rights">15. Vaše práva</a></li><li><a href="#us-states">16. Doplňujúce informácie pre obyvateľov štátov USA</a></li><li><a href="#other-countries">17. Iné krajiny</a></li><li><a href="#children">18. Deti</a></li><li><a href="#permissions">19. Povolenia</a></li><li><a href="#changes">20. Zmeny týchto zásad</a></li><li><a href="#contact">21. Kontakt</a></li></ol></nav>
 <section id="summary">
@@ -149,7 +149,7 @@
 <tr><td>Údaje v zariadení</td><td>Kým ich v aplikácii nevymažete, nezvolíte „Začať odznova“ alebo aplikáciu neodstránite.</td></tr>
 <tr><td>Štatistiky používania (údaje o udalostiach)</td><td>14 mesiacov (najdlhšia doba, ktorú Google Analytics ponúka), potom ich Google automaticky vymaže. Kým aplikáciu používate, doba pre údaje spojené s jej náhodným ID aplikácie sa každým použitím začína znova. Súhrnné prehľady bez identifikátorov môžu zostať dlhšie.</td></tr>
 <tr><td>Hlásenia o pádoch</td><td>90 dní.</td></tr>
-<tr><td>Identifikátory inštalácie, tokeny push upozornení a prihlásenia do tém</td><td>Kým sa nevymažú (oddiel 13) alebo kým ich Firebase nevymaže ako neaktívne podľa svojich pravidiel.</td></tr>
+<tr><td>Identifikátory inštalácie, tokeny push upozornení a prihlásenia do tém</td><td>Kým ich Firebase nevymaže ako neaktívne podľa svojich pravidiel; prihlásenia do tém končia aj vypnutím noviniek.</td></tr>
 <tr><td>E-maily</td><td>Kým je to potrebné na odpoveď, potom najviac 3 roky pre prípad ďalších otázok alebo právnych nárokov; dlhšie len, ak si to vyžaduje spor.</td></tr>
 <tr><td>Účtovné záznamy o predaji</td><td>Tak dlho, ako vyžadujú daňové a účtovné predpisy (na Slovensku spravidla 10 rokov).</td></tr>
 </tbody>
@@ -158,14 +158,10 @@
 
 <section id="deletion">
 <h2>13. Vymazanie údajov</h2>
-<p><strong>V aplikácii:</strong> Nastavenia → Súkromie a upozornenia → <em>Vymazať zozbierané dáta</em> urobí v telefóne a v spoločnosti Google tri veci:</p>
-<ol>
-<li>vymaže ešte neodoslané hlásenia o pádoch;</li>
-<li>vymaže údaje Analytics uložené v telefóne a pridelí aplikácii nový identifikátor inštancie, takže neskoršie štatistiky sa nespoja s predchádzajúcimi;</li>
-<li>vymaže identifikátor inštalácie Firebase v spoločnosti Google. Firebase potom do 180 dní odstráni údaje naviazané na tento identifikátor (Remote Config, Cloud Messaging a ďalšie služby Firebase, ktoré ho používajú) zo svojich bežných aj záložných systémov a aplikácia sa pri zapnutých novinkách prihlási do tém znova s novým identifikátorom.</li>
-</ol>
-<p><strong>Čo nevymaže:</strong> štatistiky používania a hlásenia o pádoch, ktoré Google už dostal. Vymažú sa automaticky po uplynutí doby uchovávania (oddiel 12). Nevieme ich priradiť k vám; ak nám poskytnete identifikátor inštancie aplikácie, požiadame Google o ich skoršie vymazanie. Zostávajú aj vaše nastavenia v telefóne a vaše zálohy.</p>
-<p>Odstránením aplikácie sa vymaže všetko v telefóne. Ďalšie možnosti: <a href="../privacy-requests-sk/">Žiadosti o ochranu súkromia a vymazanie údajov</a>.</p>
+<p><strong>V aplikácii:</strong> v Nastavenia → Súkromie a upozornenia vypnite <em>Štatistiky používania</em>, <em>Hlásenia o pádoch</em> alebo <em>Novinky a ponuky</em>. Odvtedy sa na daný účel už nič neodošle: ešte neodoslané hlásenia o pádoch sa v telefóne vymažú a aplikácia sa odhlási z tém noviniek.</p>
+<p><strong>Odstránením aplikácie</strong> sa vymaže všetko v telefóne vrátane jej náhodných identifikátorov, takže nič, čo by sa odoslalo neskôr, sa nespojí s tým, čo sa odoslalo predtým. Pre kópie vo vašich vlastných zálohách platí oddiel 3.</p>
+<p><strong>V spoločnosti Google:</strong> štatistiky používania, hlásenia o pádoch a identifikátory inštalácie, ktoré už boli prijaté, sa vymažú automaticky po uplynutí doby uchovávania (oddiel 12). Sú pseudonymné a Volumer nemá konto, preto nevieme určiť, ktoré z nich sú vaše (čl. 11 GDPR); ak nám poskytnete identifikátor inštancie aplikácie, požiadame Google o ich skoršie vymazanie.</p>
+<p>Ďalšie možnosti: <a href="../privacy-requests-sk/">Žiadosti o ochranu súkromia a vymazanie údajov</a>.</p>
 </section>
 
 <section id="security">
