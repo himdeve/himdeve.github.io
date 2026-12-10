@@ -1,0 +1,5 @@
+Contact: mailto:robin@himdeve.com
+Expires: 2027-06-10T00:00:00Z
+Preferred-Languages: en, sk
+Policy: https://himdeve.github.io/volumer/security/
+Canonical: https://himdeve.github.io/.well-known/security.txt

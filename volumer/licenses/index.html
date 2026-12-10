@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="tdm-reservation" content="1">
+<title>Open Source &amp; Third-Party Licences – Volumer</title>
+<link rel="canonical" href="https://himdeve.github.io/volumer/licenses/">
+<link rel="alternate" hreflang="en" href="https://himdeve.github.io/volumer/licenses/">
+<link rel="alternate" hreflang="sk" href="https://himdeve.github.io/volumer/licenses-sk/">
+<link rel="alternate" hreflang="x-default" href="https://himdeve.github.io/volumer/licenses/">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="../icon.png">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header><nav class="lang" aria-label="Language"><ul><li><a aria-current="page" lang="en" hreflang="en" href="./">English</a></li><li><a lang="sk" hreflang="sk" href="../licenses-sk/">Slovenčina</a></li></ul></nav></header>
+<main id="content">
+
+<p class="crumb"><a href="../">Volumer</a></p><h1>Open Source &amp; Third-Party Licences</h1>
+<dl class="doc-meta"><div><dt>Document</dt><dd>VOL-OSS</dd></div><div><dt>Version</dt><dd>1.0</dd></div><div><dt>Status</dt><dd>In force</dd></div><div><dt>Published</dt><dd>10 December 2026</dd></div><div><dt>Effective</dt><dd>10 December 2026</dd></div></dl><p class="meta"><a href="../history/#licenses">Versions and changes</a></p>
+<p class="meta translation-note">Available in English and Slovak. For the other languages of the app, the English version applies until a reviewed translation is published. No language version limits the rights you have under the law of your country.</p>
+<nav class="toc" aria-label="Contents"><h2>Contents</h2><ol><li><a href="#own">Volumer itself</a></li><li><a href="#android">Android app</a></li><li><a href="#android-complete">Android app: complete list</a></li><li><a href="#ios">iOS app</a></li><li><a href="#assets">Sounds, fonts and icons</a></li><li><a href="#full-texts">Licence texts</a></li></ol></nav>
+<section id="own">
+<h2>Volumer itself</h2>
+<p>Volumer's own code, design, graphics, texts, synthesized sounds and edited sound loops are © Himdeve s. r. o., all rights reserved; they are not open source. Your rights to use the app are in the <a href="../terms/">Terms of Use</a>. The public repository of this website does not grant a licence to its content beyond what the law and GitHub's terms allow.</p>
+<p>Volumer contains the third-party components below, under their own licences. Their licences apply to those components and take precedence over our terms for them. The overview below names the main components; the complete list of every library in the Android app, generated from the build, follows it.</p>
+</section>
+
+<section id="android">
+<h2>Android app</h2>
+<table>
+<thead><tr><th>Component</th><th>Licence</th></tr></thead>
+<tbody>
+<tr><td>Kotlin standard library, kotlinx.coroutines, kotlinx.serialization, kotlinx-datetime (JetBrains)</td><td>Apache License 2.0</td></tr>
+<tr><td>Compose Multiplatform, Jetpack Compose, Material 3, Navigation 3, Lifecycle, components-resources (JetBrains, Google)</td><td>Apache License 2.0</td></tr>
+<tr><td>AndroidX: Activity, Core, Core SplashScreen, DataStore, Glance, WorkManager, ProfileInstaller</td><td>Apache License 2.0</td></tr>
+<tr><td>Koin (Kotzilla)</td><td>Apache License 2.0</td></tr>
+<tr><td>Ktor client and OkHttp engine (JetBrains); OkHttp and Okio (Square)</td><td>Apache License 2.0</td></tr>
+<tr><td>Coil (Coil Contributors)</td><td>Apache License 2.0</td></tr>
+<tr><td>Kermit (Touchlab)</td><td>Apache License 2.0</td></tr>
+<tr><td>Haze (Chris Banes)</td><td>Apache License 2.0</td></tr>
+<tr><td>material-color-utilities for Kotlin Multiplatform (MaterialKolor), based on Google's material-color-utilities</td><td>MIT License</td></tr>
+<tr><td>Firebase Android SDK: Analytics, Crashlytics, Remote Config, Cloud Messaging, Installations (Google)</td><td>Apache License 2.0; the Google Analytics measurement libraries (firebase-analytics, play-services-measurement) under the <a href="https://developer.android.com/studio/terms">Android Software Development Kit License</a></td></tr>
+<tr><td>Google Play Billing Library, Google Play services Location (Google)</td><td><a href="https://developer.android.com/studio/terms">Android Software Development Kit License</a></td></tr>
+</tbody>
+</table>
+</section>
+
+<section id="android-complete">
+<h2>Android app: complete list</h2>
+<p>Every third-party library in the Android release build, with the licence stated by its publisher. The iOS app contains the Kotlin Multiplatform libraries of this list that have an iOS version, plus the components in the next section.</p>
+<p>345 libraries in the Android release build, listed from the build on 10 December 2026.</p>
+<table class="oss">
+<thead><tr><th>Library group</th><th>Components</th><th>Licence</th></tr></thead>
+<tbody>
+<tr><td>androidx.activity</td><td>activity 1.13.0, activity-compose 1.13.0, activity-ktx 1.13.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.annotation</td><td>annotation 1.10.0, annotation-experimental 1.4.1, annotation-jvm 1.10.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.appcompat</td><td>appcompat 1.7.1, appcompat-resources 1.7.1</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.arch.core</td><td>core-common 2.2.0, core-runtime 2.2.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.autofill</td><td>autofill 1.0.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.collection</td><td>collection 1.7.0, collection-jvm 1.7.0, collection-ktx 1.7.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.compose.animation</td><td>animation 1.13.0-rc01, animation-android 1.13.0-rc01, animation-core 1.13.0-rc01, animation-core-android 1.13.0-rc01</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.compose.foundation</td><td>foundation 1.13.0-rc01, foundation-android 1.13.0-rc01, foundation-layout 1.13.0-rc01, foundation-layout-android 1.13.0-rc01</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.compose.material</td><td>material-ripple 1.13.0-rc01, material-ripple-android 1.13.0-rc01</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.compose.material3</td><td>material3 1.5.0-rc01, material3-android 1.5.0-rc01, material3-ripple 1.5.0-rc01, material3-ripple-android 1.5.0-rc01</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.compose.runtime</td><td>runtime 1.13.0-rc01, runtime-android 1.13.0-rc01, runtime-annotation 1.13.0-rc01, runtime-annotation-android 1.13.0-rc01, runtime-retain 1.13.0-rc01, runtime-retain-android 1.13.0-rc01, runtime-saveable 1.13.0-rc01, runtime-saveable-android 1.13.0-rc01</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.compose.ui</td><td>ui 1.13.0-rc01, ui-android 1.13.0-rc01, ui-geometry 1.13.0-rc01, ui-geometry-android 1.13.0-rc01, ui-graphics 1.13.0-rc01, ui-graphics-android 1.13.0-rc01, ui-text 1.13.0-rc01, ui-text-android 1.13.0-rc01, ui-tooling-preview 1.13.0-rc01, ui-tooling-preview-android 1.13.0-rc01, ui-unit 1.13.0-rc01, ui-unit-android 1.13.0-rc01, ui-util 1.13.0-rc01, ui-util-android 1.13.0-rc01</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.concurrent</td><td>concurrent-futures 1.1.0, concurrent-futures-ktx 1.1.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.core</td><td>core 1.19.1, core-ktx 1.19.1, core-remoteviews 1.1.0, core-splashscreen 1.2.0, core-viewtree 1.0.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.cursoradapter</td><td>cursoradapter 1.0.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.customview</td><td>customview 1.0.0, customview-poolingcontainer 1.0.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.datastore</td><td>datastore 1.3.0, datastore-android 1.3.0, datastore-core 1.3.0, datastore-core-android 1.3.0, datastore-core-okio 1.3.0, datastore-core-okio-jvm 1.3.0, datastore-preferences 1.3.0, datastore-preferences-android 1.3.0, datastore-preferences-core 1.3.0, datastore-preferences-core-android 1.3.0, datastore-preferences-proto 1.3.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.datastore</td><td>datastore-preferences-external-protobuf 1.3.0</td><td>BSD 3-Clause License</td></tr>
+<tr><td>androidx.documentfile</td><td>documentfile 1.0.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.drawerlayout</td><td>drawerlayout 1.0.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.emoji2</td><td>emoji2 1.7.0, emoji2-views-helper 1.7.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.exifinterface</td><td>exifinterface 1.4.2</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.fragment</td><td>fragment 1.8.9, fragment-ktx 1.8.9</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.glance</td><td>glance 1.2.0, glance-appwidget 1.2.0, glance-appwidget-proto 1.2.0, glance-material3 1.2.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.glance</td><td>glance-appwidget-external-protobuf 1.2.0</td><td>BSD 3-Clause License</td></tr>
+<tr><td>androidx.graphics</td><td>graphics-path 1.1.0, graphics-shapes 1.1.0, graphics-shapes-android 1.1.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.interpolator</td><td>interpolator 1.0.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.legacy</td><td>legacy-support-core-utils 1.0.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.lifecycle</td><td>lifecycle-common 2.11.0, lifecycle-common-java8 2.11.0, lifecycle-common-jvm 2.11.0, lifecycle-livedata 2.11.0, lifecycle-livedata-core 2.11.0, lifecycle-livedata-core-ktx 2.11.0, lifecycle-process 2.11.0, lifecycle-runtime 2.11.0, lifecycle-runtime-android 2.11.0, lifecycle-runtime-compose 2.11.0, lifecycle-runtime-compose-android 2.11.0, lifecycle-runtime-ktx 2.11.0, lifecycle-runtime-ktx-android 2.11.0, lifecycle-service 2.11.0, lifecycle-viewmodel 2.11.0, lifecycle-viewmodel-android 2.11.0, lifecycle-viewmodel-compose 2.11.0, lifecycle-viewmodel-compose-android 2.11.0, lifecycle-viewmodel-ktx 2.11.0, lifecycle-viewmodel-navigation3 2.11.0, lifecycle-viewmodel-navigation3-android 2.11.0, lifecycle-viewmodel-savedstate 2.11.0, lifecycle-viewmodel-savedstate-android 2.11.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.loader</td><td>loader 1.0.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.localbroadcastmanager</td><td>localbroadcastmanager 1.0.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.navigation3</td><td>navigation3-runtime 1.2.1, navigation3-runtime-android 1.2.1, navigation3-ui 1.2.1, navigation3-ui-android 1.2.1</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.navigationevent</td><td>navigationevent 1.1.1, navigationevent-android 1.1.1, navigationevent-compose 1.1.1, navigationevent-compose-android 1.1.1</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.print</td><td>print 1.0.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.privacysandbox.ads</td><td>ads-adservices 1.1.0-beta11, ads-adservices-java 1.1.0-beta11</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.profileinstaller</td><td>profileinstaller 1.4.1</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.resourceinspection</td><td>resourceinspection-annotation 1.0.1</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.room</td><td>room-common 2.7.0, room-common-jvm 2.7.0, room-runtime 2.7.0, room-runtime-android 2.7.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.savedstate</td><td>savedstate 1.5.0, savedstate-android 1.5.0, savedstate-compose 1.5.0, savedstate-compose-android 1.5.0, savedstate-ktx 1.5.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.sqlite</td><td>sqlite 2.5.0, sqlite-android 2.5.0, sqlite-framework 2.5.0, sqlite-framework-android 2.5.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.startup</td><td>startup-runtime 1.2.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.tracing</td><td>tracing 2.0.5, tracing-android 2.0.5, tracing-ktx 2.0.5</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.vectordrawable</td><td>vectordrawable 1.1.0, vectordrawable-animated 1.1.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.versionedparcelable</td><td>versionedparcelable 1.1.1</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.viewpager</td><td>viewpager 1.0.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.window</td><td>window 1.5.0, window-core 1.5.0, window-core-android 1.5.0</td><td>Apache License 2.0</td></tr>
+<tr><td>androidx.work</td><td>work-runtime 2.12.0, work-runtime-ktx 2.12.0</td><td>Apache License 2.0</td></tr>
+<tr><td>co.touchlab</td><td>kermit 2.2.0, kermit-android 2.2.0, kermit-core 2.2.0, kermit-core-android 2.2.0, stately-concurrency 2.1.0, stately-concurrency-jvm 2.1.0, stately-concurrent-collections 2.1.0, stately-concurrent-collections-jvm 2.1.0, stately-strict 2.1.0, stately-strict-jvm 2.1.0</td><td>Apache License 2.0</td></tr>
+<tr><td>com.android.billingclient</td><td>billing 9.1.0, billing-ktx 9.1.0</td><td>Android Software Development Kit License</td></tr>
+<tr><td>com.google.accompanist</td><td>accompanist-drawablepainter 0.37.3</td><td>Apache License 2.0</td></tr>
+<tr><td>com.google.android.datatransport</td><td>transport-api 5.0.0, transport-backend-cct 5.0.0, transport-runtime 5.0.0</td><td>Apache License 2.0</td></tr>
+<tr><td>com.google.android.gms</td><td>play-services-ads-identifier 18.0.0, play-services-base 18.9.0, play-services-basement 18.9.0, play-services-cloud-messaging 17.4.0, play-services-location 21.4.0, play-services-measurement 24.0.0, play-services-measurement-api 24.0.0, play-services-measurement-base 24.0.0, play-services-measurement-impl 24.0.0, play-services-measurement-sdk 24.0.0, play-services-measurement-sdk-api 24.0.0, play-services-stats 17.0.2, play-services-tasks 18.4.0</td><td>Android Software Development Kit License</td></tr>
+<tr><td>com.google.code.findbugs</td><td>jsr305 3.0.2</td><td>Apache License 2.0</td></tr>
+<tr><td>com.google.errorprone</td><td>error_prone_annotations 2.26.0</td><td>Apache License 2.0</td></tr>
+<tr><td>com.google.firebase</td><td>firebase-analytics 24.0.0, firebase-iid-interop 17.1.0, firebase-measurement-connector 20.0.1</td><td>Android Software Development Kit License</td></tr>
+<tr><td>com.google.firebase</td><td>firebase-abt 24.0.0, firebase-annotations 18.0.0, firebase-common 23.0.0, firebase-components 20.0.0, firebase-config 24.0.1, firebase-config-interop 17.0.0, firebase-crashlytics 21.1.0, firebase-datatransport 21.0.0, firebase-encoders 18.0.0, firebase-encoders-json 19.0.0, firebase-encoders-proto 17.0.0, firebase-installations 20.0.0, firebase-installations-interop 18.0.0, firebase-messaging 26.0.2, firebase-sessions 4.0.2</td><td>Apache License 2.0</td></tr>
+<tr><td>com.google.guava</td><td>failureaccess 1.0.1, guava 31.1-android, listenablefuture 9999.0-empty-to-avoid-conflict-with-guava</td><td>Apache License 2.0</td></tr>
+<tr><td>com.google.j2objc</td><td>j2objc-annotations 1.3</td><td>Apache License 2.0</td></tr>
+<tr><td>com.materialkolor</td><td>material-color-utilities 5.0.1, material-color-utilities-android 5.0.1</td><td>MIT License</td></tr>
+<tr><td>com.squareup.okhttp3</td><td>okhttp 5.5.1, okhttp-android 5.5.1</td><td>Apache License 2.0</td></tr>
+<tr><td>com.squareup.okio</td><td>okio 3.18.2, okio-jvm 3.18.2</td><td>Apache License 2.0</td></tr>
+<tr><td>dev.chrisbanes.haze</td><td>haze 2.1.0, haze-android 2.1.0, haze-glass 2.1.0, haze-glass-android 2.1.0, haze-glass-material3 2.1.0, haze-glass-material3-android 2.1.0, haze-utils 2.1.0, haze-utils-android 2.1.0</td><td>Apache License 2.0</td></tr>
+<tr><td>dev.drewhamilton.poko</td><td>poko-annotations 0.23.1, poko-annotations-jvm 0.23.1</td><td>Apache License 2.0</td></tr>
+<tr><td>io.coil-kt.coil3</td><td>coil 3.6.3, coil-android 3.6.3, coil-compose 3.6.3, coil-compose-android 3.6.3, coil-compose-core 3.6.3, coil-compose-core-android 3.6.3, coil-core 3.6.3, coil-core-android 3.6.3, coil-network-core 3.6.3, coil-network-core-android 3.6.3, coil-network-ktor3 3.6.3, coil-network-ktor3-android 3.6.3</td><td>Apache License 2.0</td></tr>
+<tr><td>io.insert-koin</td><td>koin-android 4.2.2, koin-compose 4.2.2, koin-compose-android 4.2.2, koin-compose-viewmodel 4.2.2, koin-compose-viewmodel-android 4.2.2, koin-core 4.2.2, koin-core-jvm 4.2.2, koin-core-viewmodel 4.2.2, koin-core-viewmodel-android 4.2.2</td><td>Apache License 2.0</td></tr>
+<tr><td>io.ktor</td><td>ktor-client-core 3.6.1, ktor-client-core-jvm 3.6.1, ktor-client-okhttp 3.6.1, ktor-client-okhttp-jvm 3.6.1, ktor-events 3.6.1, ktor-events-jvm 3.6.1, ktor-http 3.6.1, ktor-http-cio 3.6.1, ktor-http-cio-jvm 3.6.1, ktor-http-jvm 3.6.1, ktor-io 3.6.1, ktor-io-jvm 3.6.1, ktor-network 3.6.1, ktor-network-jvm 3.6.1, ktor-serialization 3.6.1, ktor-serialization-jvm 3.6.1, ktor-sse 3.6.1, ktor-sse-jvm 3.6.1, ktor-utils 3.6.1, ktor-utils-jvm 3.6.1, ktor-websocket-serialization 3.6.1, ktor-websocket-serialization-jvm 3.6.1, ktor-websockets 3.6.1, ktor-websockets-jvm 3.6.1</td><td>Apache License 2.0</td></tr>
+<tr><td>javax.inject</td><td>javax.inject 1</td><td>Apache License 2.0</td></tr>
+<tr><td>org.checkerframework</td><td>checker-qual 3.12.0</td><td>MIT License</td></tr>
+<tr><td>org.jetbrains</td><td>annotations 23.0.0</td><td>Apache License 2.0</td></tr>
+<tr><td>org.jetbrains.androidx.lifecycle</td><td>lifecycle-common 2.11.0, lifecycle-common-jvm 2.11.0, lifecycle-runtime 2.11.0, lifecycle-runtime-android 2.11.0, lifecycle-runtime-compose 2.11.0, lifecycle-runtime-compose-android 2.11.0, lifecycle-viewmodel 2.11.0, lifecycle-viewmodel-android 2.11.0, lifecycle-viewmodel-compose 2.11.0, lifecycle-viewmodel-compose-android 2.11.0, lifecycle-viewmodel-navigation3 2.11.0, lifecycle-viewmodel-navigation3-android 2.11.0, lifecycle-viewmodel-savedstate 2.11.0, lifecycle-viewmodel-savedstate-android 2.11.0</td><td>Apache License 2.0</td></tr>
+<tr><td>org.jetbrains.androidx.navigation3</td><td>navigation3-ui 1.2.0, navigation3-ui-android 1.2.0</td><td>Apache License 2.0</td></tr>
+<tr><td>org.jetbrains.androidx.navigationevent</td><td>navigationevent-compose 1.1.0</td><td>Apache License 2.0</td></tr>
+<tr><td>org.jetbrains.androidx.savedstate</td><td>savedstate 1.4.0, savedstate-compose 1.4.0</td><td>Apache License 2.0</td></tr>
+<tr><td>org.jetbrains.compose.animation</td><td>animation 1.13.0-rc01, animation-android 1.13.0-rc01, animation-core 1.13.0-rc01, animation-core-android 1.13.0-rc01</td><td>Apache License 2.0</td></tr>
+<tr><td>org.jetbrains.compose.components</td><td>components-resources 1.13.0-rc01, components-resources-android 1.13.0-rc01</td><td>Apache License 2.0</td></tr>
+<tr><td>org.jetbrains.compose.foundation</td><td>foundation 1.13.0-rc01, foundation-android 1.13.0-rc01, foundation-layout 1.13.0-rc01, foundation-layout-android 1.13.0-rc01</td><td>Apache License 2.0</td></tr>
+<tr><td>org.jetbrains.compose.material</td><td>material-ripple 1.13.0-rc01, material-ripple-android 1.13.0-rc01</td><td>Apache License 2.0</td></tr>
+<tr><td>org.jetbrains.compose.material3</td><td>material3 1.13.0-rc01, material3-android 1.13.0-rc01, material3-ripple 1.13.0-rc01, material3-ripple-android 1.13.0-rc01</td><td>Apache License 2.0</td></tr>
+<tr><td>org.jetbrains.compose.runtime</td><td>runtime 1.13.0-rc01, runtime-android 1.13.0-rc01, runtime-saveable 1.13.0-rc01, runtime-saveable-android 1.13.0-rc01</td><td>Apache License 2.0</td></tr>
+<tr><td>org.jetbrains.compose.ui</td><td>ui 1.13.0-rc01, ui-android 1.13.0-rc01, ui-geometry 1.13.0-rc01, ui-geometry-android 1.13.0-rc01, ui-graphics 1.13.0-rc01, ui-graphics-android 1.13.0-rc01, ui-text 1.13.0-rc01, ui-text-android 1.13.0-rc01, ui-tooling-preview 1.13.0-rc01, ui-tooling-preview-android 1.13.0-rc01, ui-unit 1.13.0-rc01, ui-unit-android 1.13.0-rc01, ui-util 1.13.0-rc01, ui-util-android 1.13.0-rc01</td><td>Apache License 2.0</td></tr>
+<tr><td>org.jetbrains.kotlin</td><td>kotlin-stdlib 2.4.21, kotlin-stdlib-jdk7 2.1.21, kotlin-stdlib-jdk8 2.1.21</td><td>Apache License 2.0</td></tr>
+<tr><td>org.jetbrains.kotlinx</td><td>atomicfu 0.28.0, atomicfu-jvm 0.28.0, kotlinx-coroutines-android 1.11.0, kotlinx-coroutines-core 1.11.0, kotlinx-coroutines-core-jvm 1.11.0, kotlinx-coroutines-play-services 1.11.0, kotlinx-coroutines-slf4j 1.11.0, kotlinx-datetime 0.8.0, kotlinx-datetime-jvm 0.8.0, kotlinx-io-bytestring 0.9.1, kotlinx-io-bytestring-jvm 0.9.1, kotlinx-io-core 0.9.1, kotlinx-io-core-jvm 0.9.1, kotlinx-serialization-core 1.13.0, kotlinx-serialization-core-jvm 1.13.0, kotlinx-serialization-json 1.13.0, kotlinx-serialization-json-jvm 1.13.0</td><td>Apache License 2.0</td></tr>
+<tr><td>org.jspecify</td><td>jspecify 1.0.0</td><td>Apache License 2.0</td></tr>
+<tr><td>org.slf4j</td><td>slf4j-api 2.0.19</td><td>MIT License</td></tr>
+</tbody>
+</table>
+</section>
+
+<section id="ios">
+<h2>iOS app</h2>
+<table>
+<thead><tr><th>Component</th><th>Licence</th></tr></thead>
+<tbody>
+<tr><td>The Kotlin and Compose Multiplatform components listed for Android (where used on iOS), Ktor Darwin engine</td><td>Apache License 2.0</td></tr>
+<tr><td>Firebase iOS SDK (FirebaseAnalyticsCore, Crashlytics, Messaging, Remote Config, Installations), GoogleUtilities, GoogleDataTransport, Promises, GTMSessionFetcher, App Check, interop-ios-for-google-sdks, Abseil, gRPC</td><td>Apache License 2.0</td></tr>
+<tr><td>GoogleAppMeasurement</td><td>Apache License 2.0</td></tr>
+<tr><td>nanopb</td><td>zlib License</td></tr>
+<tr><td>LevelDB</td><td>BSD 3-Clause License</td></tr>
+<tr><td>BoringSSL (inside gRPC)</td><td>Apache License 2.0</td></tr>
+</tbody>
+</table>
+</section>
+
+<section id="assets">
+<h2>Sounds, fonts and icons</h2>
+<p>Six sleep sounds are edited from field recordings dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> on Freesound; we credit their authors with thanks: “RAINVege_Forest…” by newlocknew (rain), “Ocean_coast_04_092025_0659AM” by YevgVerh (ocean), “Wheat in the Wind” by bdvictor (gentle wind), “Crickets At Night – Raw sound” by Defelozedd94 (night forest), “Mountain Stream Flowing Past from the Riverbank…” by bassimat (mountain stream), “Aachen_Burning Fireplace…” by visionear (fireplace). The noises, fan and air conditioner are synthesized by Volumer.</p>
+<p>The word “Volumer” in the splash screen is drawn from Roboto Flex (Google), licensed under the <a href="https://openfontlicense.org/">SIL Open Font License 1.1</a>. Icons are Material Symbols / Material Icons (Google, Apache License 2.0) and, on iOS, SF Symbols, used under Apple's licence.</p>
+</section>
+
+<section id="full-texts">
+<h2>Licence texts</h2>
+<ul>
+<li><a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a></li>
+<li><a href="https://opensource.org/license/mit">MIT License</a></li>
+<li><a href="https://opensource.org/license/bsd-3-clause">BSD 3-Clause License</a></li>
+<li><a href="https://opensource.org/license/zlib">zlib License</a></li>
+<li><a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a></li>
+<li><a href="https://creativecommons.org/publicdomain/zero/1.0/legalcode">CC0 1.0 Universal</a></li>
+</ul>
+<p>None of the Android libraries in the complete list contains a NOTICE file that would have to be reproduced here.</p>
+</section>
+
+</main>
+<footer><p><a href="../privacy/">Privacy Policy</a> · <a href="../terms/">Terms of Use</a> · <a href="../safety/">Safety &amp; Responsible Use</a> · <a href="../legal/">Legal Notice</a> · <a href="../support/">Support &amp; FAQ</a></p><p class="meta">© 2026 Himdeve s. r. o. · Opatovce nad Nitrou 171, 972 02 Opatovce nad Nitrou, Slovak Republic · IČO 54 233 038</p></footer>
+</body>
+</html>
